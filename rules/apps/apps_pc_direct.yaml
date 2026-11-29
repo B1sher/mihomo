@@ -6,7 +6,7 @@
 payload:
   #Windows
     # Roblox
-  - PROCESS-NAME,RobloxPlayerLauncher.exe
-  - PROCESS-NAME,RobloxPlayerBeta.exe
-  - PROCESS-NAME,RobloxStudioLauncherBeta.exe
-  - PROCESS-NAME,RobloxStudioBeta.exe
+  #- PROCESS-NAME,RobloxPlayerLauncher.exe
+  #- PROCESS-NAME,RobloxPlayerBeta.exe
+  #- PROCESS-NAME,RobloxStudioLauncherBeta.exe
+  #- PROCESS-NAME,RobloxStudioBeta.exe

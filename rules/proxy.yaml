@@ -23,8 +23,8 @@ payload:
   - +.oppo.com
   - +.oppomobile.com
     #Other
-  - +.nocookie.net # Fandom Wiki media
-  - +.cobalt.tools # Download manager
-  - +.githubusercontent.com
-  - +.jsdelivr.net
-  - +.morphe.software
+  - +.nocookie.net            # Fandom Wiki media
+  - +.cobalt.tools            # Download manager
+  - +.githubusercontent.com   # Github usercontent
+  - +.jsdelivr.network        # Jsdeliver
+  - +.morphe.software         # Morphe

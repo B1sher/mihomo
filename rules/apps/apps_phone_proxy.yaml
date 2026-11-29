@@ -6,9 +6,21 @@
 # =====================================================================
 
 payload:
-  # Android
+  # Android apps
   - PROCESS-NAME,com.reddit.frontpage           # Reddit
   - PROCESS-NAME,notion.id                      # Notion
   - PROCESS-NAME,com.anthropic.claude           # Claude
   - PROCESS-NAME,com.openai.chatgpt             # ChatGPT
   - PROCESS-NAME,com.google.android.apps.bard   # Gemini
+  - PROCESS-NAME,com.snapchat.android           # Snapchat
+
+  # Android games
+    #Brawl Stars
+  - PROCESS-NAME,com.supercell.brawlstars
+  - DOMAIN-SUFFIX,brawlstars.com
+  - DOMAIN-SUFFIX,supercell.com
+  - DOMAIN-SUFFIX,supercellgames.com
+    #Clash of Clans
+  - PROCESS-NAME,com.supercell.clashofclans
+    #Clash royale
+  - PROCESS-NAME,com.supercell.clashroyale
