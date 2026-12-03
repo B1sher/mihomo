@@ -22,11 +22,6 @@ payload:
   - +.heytapmobi.com
   - +.oppo.com
   - +.oppomobile.com
-    #Speedtest
-  - +.speedtest.net
-  - +.ooklaserver.net
-  - +.ookla.com
-  - +.cdnst.net
     #Other
   - +.nocookie.net            # Fandom Wiki media
   - +.cobalt.tools            # Download manager
