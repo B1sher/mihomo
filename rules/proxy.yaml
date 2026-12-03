@@ -25,6 +25,7 @@ payload:
     #Speedtest
   - +.speedtest.net
   - +.ooklaserver.net
+  - +.ookla.com
     #Other
   - +.nocookie.net            # Fandom Wiki media
   - +.cobalt.tools            # Download manager
