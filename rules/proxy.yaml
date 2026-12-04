@@ -5,6 +5,8 @@
 payload:
   # Разное
   - +.rule34.xxx
+  - +.redgifs.com
+  - +.speedtest.net
     #E-hentai
   - +.e-hentai.org
   - +.hath.network # media CDN
