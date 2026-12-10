@@ -4,6 +4,7 @@
 
 payload:
   # Разное
+  - +.nhentai.to
   - +.rule34.xxx
     #E-hentai
   - +.e-hentai.org
@@ -22,12 +23,6 @@ payload:
   - +.heytapmobi.com
   - +.oppo.com
   - +.oppomobile.com
-    #Speedtest
-  - +.speedtest.net
-  - +.ookla.com
-  - +.ooklaserver.org
-  - +.ooklaserver.net
-  - +.cdnst.net
     #Other
   - +.nocookie.net            # Fandom Wiki media
   - +.cobalt.tools            # Download manager
