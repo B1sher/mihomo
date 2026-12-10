@@ -4,7 +4,6 @@
 
 payload:
   # Разное
-  - +.nhentai.to
   - +.rule34.xxx
     #E-hentai
   - +.e-hentai.org
@@ -14,6 +13,9 @@ payload:
   - +.emberglade.net # media CDN
   - +.cdn.sadbaguette.com # video CDN
   - +.boomio-cdn.com # video CDN
+    #nhentai
+  - +.nhentai.to
+  - +.supercdn.site
     #Realme обновление прошивок
   - +.realme.com
   - +.realme.net
