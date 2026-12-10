@@ -14,9 +14,7 @@ payload:
   - +.cdn.sadbaguette.com # video CDN
   - +.boomio-cdn.com # video CDN
     #nhentai
-  - +.nhentai.to
-  - +.supercdn.site
-  - +.dogehls.xyz
+  - +.nhentai.net
     #Realme обновление прошивок
   - +.realme.com
   - +.realme.net
