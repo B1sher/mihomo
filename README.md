@@ -46,7 +46,7 @@ rules/
 | [ads_universal](https://raw.githubusercontent.com/B1sher/mihomo/lists/ads_universal.mrs) | `mrs` | 12:44 | 24.11.26 |
 | **2. Кастомные маршруты** | | | |
 | [direct](https://raw.githubusercontent.com/B1sher/mihomo/lists/direct.mrs) | `mrs` | 13:17 | 03.10.26 |
-| [proxy](https://raw.githubusercontent.com/B1sher/mihomo/lists/proxy.mrs) | `mrs` | 08:48 | 10.12.26 |
+| [proxy](https://raw.githubusercontent.com/B1sher/mihomo/lists/proxy.mrs) | `mrs` | 10:43 | 10.12.26 |
 | **3. Приложения** | | | |
 | [apps_pc_direct](https://raw.githubusercontent.com/B1sher/mihomo/main/rules/apps/apps_pc_direct.yaml) | `yaml` | 09:49 | 29.11.26 |
 | [apps_pc_proxy](https://raw.githubusercontent.com/B1sher/mihomo/main/rules/apps/apps_pc_proxy.yaml) | `yaml` | 06:01 | 24.09.26 |
