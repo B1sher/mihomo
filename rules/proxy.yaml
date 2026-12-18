@@ -8,6 +8,7 @@ payload:
     #E-hentai
   - +.e-hentai.org
   - +.hath.network # media CDN
+  - +.ehgt.org # thumbnails
     #Rule34video
   - +.rule34video.com
   - +.emberglade.net # media CDN
