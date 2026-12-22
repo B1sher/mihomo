@@ -16,6 +16,8 @@ payload:
   - +.boomio-cdn.com # video CDN
     #nhentai
   - +.nhentai.net
+    #redgifs
+  - +.redgifs.com
     #Realme обновление прошивок
   - +.realme.com
   - +.realme.net
